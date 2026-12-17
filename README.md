@@ -1,5 +1,7 @@
 # 个人网站
 
+> 线上地址：**https://yuyao1175.github.io/**（仓库 `YuYao1175/YuYao1175.github.io`，GitHub Pages 自动发布）
+
 一个不依赖任何框架和外部资源的静态个人网站：深/浅色主题、响应式布局、滚动显现动画、移动端菜单，纯手写 HTML + CSS + JS。
 
 ## 文件结构
